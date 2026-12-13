@@ -1,22 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Logo: una "L" hecha con un hilo que termina en un lazo (el hilo atado al
+     dedo para no olvidarse de algo). Un único trazo del mismo grosor. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Trazo de la L -->
     <path
-        android:pathData="M42,34 L42,72 L60,72"
+        android:pathData="M42,33 L42,72 L56,72 C67,72 76,65 72.5,57 C69,49.5 58,53 60.5,63 C62,70 68.5,75 71.5,81"
         android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="7"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:fillColor="#00000000"/>
-    <!-- Lazo al final del hilo -->
-    <path
-        android:pathData="M60,72 C70,72 74,62 68,58 C62,54 58,64 66,70 C70,73 72,76 72,79"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="5"
+        android:strokeWidth="6.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
         android:fillColor="#00000000"/>
